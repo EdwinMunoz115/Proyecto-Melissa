@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre Mí | Melissa Bermúdez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../CSS/sobre-mi.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="header">
+      <div class="brand" aria-label="Melissa Bermúdez">
+        <span class="brand-first">MELISSA</span>
+        <span class="brand-last">BERMÚDEZ</span>
+      </div>
+
+      <nav class="nav" aria-label="Menú principal">
+        <a class="nav-link" href="./index.html">INICIO</a>
+        <a class="nav-link" href="./proyectos.html">PROYECTOS</a>
+        <a class="nav-link active" href="./sobre-mi.html">SOBRE MÍ</a>
+        <a class="nav-link" href="./cv.html">CV</a>
+      </nav>
+    </header>
+
+    <main class="about-main">
+      <section class="about-panel">
+        <h1>SERPIENTES Y ESCALERAS</h1>
+        <p>Mi carrera ha sido un tablero de aprendizaje. Las escaleras me impulsaron y las serpientes me enseñaron las lecciones más valiosas. Haz clic en las casillas para conocer mi historia.</p>
+      </section>
+
+      <section class="board-section" aria-label="Tablero de historia profesional">
+        <div class="board-top-ui">
+          <div class="game-dice" id="gameDice" hidden role="button" tabindex="0" aria-live="polite" aria-label="Dado del juego">
+            <div class="dice-grid" id="diceGrid"></div>
+            <span class="dice-label">DADO</span>
+          </div>
+        </div>
+
+        <div class="board-grid">
+          <a class="board-card card-green" href="#" id="inicioCard" data-step="1">
+            <span class="card-number">1</span>
+            <span class="card-icon">✧</span>
+            <span class="card-title">INICIO</span>
+            <span class="cat-piece" id="catPiece" hidden>🐈‍⬛</span>
+          </a>
+
+          <a class="board-card" href="./proyectos.html#bellas-artes" data-step="2">
+            <span class="card-number">2</span>
+            <span class="card-title">BELLAS ARTES</span>
+          </a>
+
+          <a class="board-card card-blue has-token" href="./proyectos.html#primer-ui" data-step="3">
+            <span class="card-number">3</span>
+            <span class="card-icon">🏆</span>
+            <span class="card-title">MI PRIMER UI</span>
+            <span class="card-token">🚀</span>
+          </a>
+
+          <a class="board-card" href="./proyectos.html#tipografia" data-step="4">
+            <span class="card-number">4</span>
+            <span class="card-title">TIPOGRAFÍA</span>
+          </a>
+
+          <a class="board-card card-yellow has-token" href="./proyectos.html#burnout" data-step="5">
+            <span class="card-number">5</span>
+            <span class="card-icon">!</span>
+            <span class="card-title">EL BURNOUT</span>
+            <span class="card-token">!</span>
+          </a>
+
+          <a class="board-card" href="./proyectos.html#freelancing" data-step="6">
+            <span class="card-number">6</span>
+            <span class="card-title">FREELANCING</span>
+          </a>
+
+          <a class="board-card card-blue has-token" href="./proyectos.html#agencia-top" data-step="7">
+            <span class="card-number">7</span>
+            <span class="card-icon">🚀</span>
+            <span class="card-title">AGENCIA TOP</span>
+            <span class="card-token">🚀</span>
+          </a>
+
+          <a class="board-card" href="./proyectos.html#sistemas" data-step="8">
+            <span class="card-number">8</span>
+            <span class="card-title">SISTEMAS</span>
+          </a>
+
+          <a class="board-card" href="./proyectos.html#mentoria" data-step="9">
+            <span class="card-number">9</span>
+            <span class="card-title">MENTORÍA</span>
+          </a>
+
+          <a class="board-card card-pink" href="./proyectos.html#meta-actual" data-step="10">
+            <span class="card-number">10</span>
+            <span class="card-icon">🏆</span>
+            <span class="card-title">META ACTUAL</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-title">DISEÑADO CON CORAZÓN MX</p>
+      <p class="footer-copy">© 2026 Melissa Bermúdez. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+
+  <script src="../JS/sobre-mi.js"></script>
+</body>
+</html>
