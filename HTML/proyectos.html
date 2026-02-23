@@ -26,9 +26,62 @@
     </header>
 
     <main class="projects-main">
-      <section class="projects-panel">
-        <h1>PROYECTOS</h1>
-        <p>Esta sección ya está lista para que agregues tus proyectos.</p>
+      <section class="loteria-wrap" aria-label="Lotería de proyectos">
+        <div class="loteria-board">
+          <article class="loteria-cell">
+            <span class="cell-icon">🎨</span>
+            <span class="cell-text">PALETA</span>
+          </article>
+          <article class="loteria-cell">
+            <span class="cell-icon">✏️</span>
+            <span class="cell-text">BOCETO</span>
+          </article>
+          <article class="loteria-cell">
+            <span class="cell-icon">🧩</span>
+            <span class="cell-text">WIREFRAME</span>
+          </article>
+          <article class="loteria-cell">
+            <span class="cell-icon">🧠</span>
+            <span class="cell-text">IDEA</span>
+          </article>
+          <article class="loteria-cell">
+            <span class="cell-icon">🖥️</span>
+            <span class="cell-text">UI KIT</span>
+          </article>
+          <article class="loteria-cell">
+            <span class="cell-icon">🔤</span>
+            <span class="cell-text">TIPOGRAFÍA</span>
+          </article>
+          <article class="loteria-cell">
+            <span class="cell-icon">📐</span>
+            <span class="cell-text">GRID</span>
+          </article>
+          <article class="loteria-cell">
+            <span class="cell-icon">🎬</span>
+            <span class="cell-text">MOTION</span>
+          </article>
+          <article class="loteria-cell">
+            <span class="cell-icon">✅</span>
+            <span class="cell-text">PROTOTIPO</span>
+          </article>
+        </div>
+
+        <aside class="cards-panel" aria-label="Cartas de lotería">
+          <h2 class="cards-title">CARTAS</h2>
+          <p class="cards-subtitle">Haz click en el mazo para voltear cartas.</p>
+
+          <div class="cards-game">
+            <button class="deck-button" id="deckButton" type="button" aria-label="Voltear carta">
+              <span class="deck-stack" aria-hidden="true"></span>
+              <span class="deck-count" id="deckCount">9</span>
+            </button>
+
+            <div class="revealed-zone" id="revealedZone" aria-live="polite"></div>
+          </div>
+
+          <p class="loteria-message" id="loteriaMessage" hidden>¡LOTERÍA!</p>
+          <button class="repeat-button" id="repeatButton" type="button" hidden>REPETIR LOTERÍA</button>
+        </aside>
       </section>
     </main>
 
@@ -38,6 +91,6 @@
     </footer>
   </div>
 
-  <script src="../JS/main.js"></script>
+  <script src="../JS/proyectos.js"></script>
 </body>
 </html>
